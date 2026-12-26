@@ -29,3 +29,5 @@ npm run dev
 ```
 
 The web app uses `http://localhost:8000` for the API by default. To change it, copy `frontend/.env.example` to `frontend/.env.local` and update `VITE_API_URL`.
+
+Still in development.
